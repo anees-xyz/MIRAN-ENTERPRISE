@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f28c18"><title>Workshop Equipment | Miran Enterprise</title>
+<style>
+:root{--orange:#e9a11b;--saffron:#f4b323;--ink:#073b3a;--muted:#587170;--cream:#f0f8f6;--line:#dcebe7}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,Arial,sans-serif;color:var(--ink);background:#fff}
+a{color:inherit;text-decoration:none}.topbar{background:var(--ink);color:#fff;text-align:center;padding:9px 16px;font-size:13px;letter-spacing:.3px}
+header{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid var(--line)}
+.nav{max-width:1180px;margin:auto;padding:16px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:.8px;font-size:22px}
+.logo{width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,var(--saffron),#d98a08);display:grid;place-items:center;color:#17191d;font-weight:1000;font-size:22px;box-shadow:0 5px 14px #f28c1840}
+.brand small{display:block;font-size:9px;letter-spacing:2px;color:var(--muted);margin-top:3px}
+nav{display:flex;gap:26px;font-size:14px;font-weight:700}nav a:hover{color:#e8790c}
+.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--orange);color:#17191d;font-weight:800;padding:12px 18px;border-radius:9px}
+.menu{display:none;background:none;border:0;font-size:25px}
+.hero{background:radial-gradient(circle at 85% 25%,#f4b32338,transparent 28%),linear-gradient(115deg,#073b3a 0%,#0b4c49 68%,#17645d 100%);color:#fff;overflow:hidden}
+.hero-inner{max-width:1180px;margin:auto;padding:82px 22px 88px;display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:35px}
+.eyebrow{color:#ffb34d;font-weight:900;text-transform:uppercase;letter-spacing:2.4px;font-size:12px}
+h1{font-size:clamp(42px,6vw,70px);line-height:1.02;margin:18px 0;font-weight:950;letter-spacing:-2px}
+h1 span{color:var(--saffron)}.hero p{color:#d5d5d5;line-height:1.75;max-width:510px;font-size:17px}
+.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn-outline{border:1px solid #ffffff66;color:#fff;padding:12px 18px;border-radius:9px;font-weight:800}
+.hero-art{min-height:330px;position:relative;display:grid;place-items:center}
+.tool-orbit{width:min(390px,85vw);aspect-ratio:1;border:1px solid #f5a12b55;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle,#f28c1824,transparent 65%);position:relative}
+.tool-orbit:before,.tool-orbit:after{content:"";position:absolute;border:1px dashed #ffb34d55;border-radius:50%;inset:28px}
+.tool-orbit:after{inset:62px}
+.tool-icon{font-size:145px;filter:drop-shadow(0 15px 22px #0008);z-index:1}
+.float-tag{position:absolute;background:#fff;color:#222;padding:12px 15px;border-radius:10px;font-weight:800;font-size:12px;box-shadow:0 10px 30px #0003}
+.tag-one{top:14%;right:-2%}.tag-two{bottom:14%;left:-2%}
+.trust{max-width:1180px;margin:-1px auto 0;padding:22px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.trust-item{background:var(--cream);border:1px solid var(--line);border-radius:12px;padding:18px;display:flex;align-items:center;gap:12px}
+.trust-icon{width:42px;height:42px;border-radius:10px;background:#e2f1ed;display:grid;place-items:center;font-size:20px}
+.trust-item strong{display:block;font-size:14px}.trust-item small{color:var(--muted);font-size:12px}
+section{scroll-margin-top:85px}.section{max-width:1180px;margin:auto;padding:76px 22px}
+.section-head{text-align:center;max-width:650px;margin:0 auto 34px}.section-head .eyebrow{color:#b8790b}
+h2{font-size:clamp(30px,4vw,42px);letter-spacing:-1px;margin:10px 0 12px}.section-head p,.about-copy p{color:var(--muted);line-height:1.7}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.category{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:#fff;transition:.2s}
+.category:hover{transform:translateY(-4px);box-shadow:0 15px 35px #4c2b1014}
+.cat-visual{height:175px;display:grid;place-items:center;background:linear-gradient(135deg,#fff3d8,#f7d58d);font-size:76px}
+.category:nth-child(2) .cat-visual,.category:nth-child(5) .cat-visual{background:linear-gradient(135deg,#e8f5f1,#cce8df)}
+.category:nth-child(3) .cat-visual,.category:nth-child(4) .cat-visual,.category:nth-child(6) .cat-visual{background:linear-gradient(135deg,#e5f3ee,#bfe0d5)}
+.cat-body{padding:20px}.cat-body h3{margin:0 0 8px;font-size:18px}.cat-body p{margin:0;color:var(--muted);font-size:13px;line-height:1.6}
+.about{background:var(--cream)}.about-inner{max-width:1180px;margin:auto;padding:75px 22px;display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+.about-art{min-height:320px;border-radius:20px;background:linear-gradient(140deg,#0b4c49,#052c2b);display:grid;place-items:center;position:relative;overflow:hidden}
+.about-art:before{content:"";position:absolute;width:280px;height:280px;border:1px solid #f4b32366;border-radius:50%}
+.about-art strong{font-size:clamp(36px,5vw,58px);color:#fff;z-index:1;text-align:center;line-height:1.05}.about-art strong span{color:var(--saffron)}
+.points{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}.point{font-size:13px;font-weight:800}.point:before{content:"✓";color:#d98a08;margin-right:8px}
+.contact{background:#1b1d21;color:#fff}.contact-inner{max-width:1180px;margin:auto;padding:68px 22px;display:flex;justify-content:space-between;align-items:center;gap:28px}.contact p{color:#c9c9c9;line-height:1.6}.contact .eyebrow{color:#ffb34d}
+footer{background:#111216;color:#aeb0b4;padding:22px;text-align:center;font-size:12px}
+@media(max-width:800px){nav{display:none;position:absolute;top:72px;left:0;right:0;background:#fff;padding:20px 24px;flex-direction:column;border-bottom:1px solid var(--line)}nav.open{display:flex}.menu{display:block}.nav-cta{display:none}.hero-inner{grid-template-columns:1fr;padding-top:58px}.hero-art{min-height:260px}.tool-orbit{width:270px}.tool-icon{font-size:105px}.trust{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}.about-inner{grid-template-columns:1fr;gap:28px}.contact-inner{align-items:flex-start;flex-direction:column}}
+@media(max-width:520px){.grid{grid-template-columns:1fr}.cat-visual{height:150px}.section{padding:58px 18px}.about-inner{padding:58px 18px}.hero-inner{padding-left:18px;padding-right:18px}.float-tag{font-size:10px}.points{grid-template-columns:1fr}}
+
+.category{display:flex;flex-direction:column}
+.category-toggle{margin:0 20px 20px;padding:11px 14px;border:1px solid var(--ink);border-radius:8px;background:#fff;color:var(--ink);font-weight:800;cursor:pointer;text-align:center}
+.category-toggle:hover{background:var(--ink);color:#fff}
+.category-more{padding:0 20px 18px}
+.category-more p{margin:0 0 14px;color:var(--muted);font-size:13px;line-height:1.65}
+.category-enquiry{font-size:12px;padding:10px 12px}
+.category-more[hidden]{display:none}
+
+
+.product-list{margin:18px 0 8px}
+.product-card{display:grid;grid-template-columns:minmax(150px,220px) 1fr;gap:16px;align-items:center;border:1px solid var(--line);border-radius:12px;padding:12px;background:#fff}
+.product-photo{display:block;width:100%;max-height:210px;object-fit:contain;border-radius:8px;background:#f7f8f7}
+.product-info h4{font-size:17px;margin:0 0 8px;color:var(--ink)}
+.product-meta,.product-note{font-size:12px;color:var(--muted);line-height:1.5}
+.product-meta{margin:0 0 10px}
+.product-price{font-size:15px;margin:0 0 6px;color:var(--ink)}
+.product-price strong{color:#b8790b}
+.product-note{margin:0}
+.product-placeholder{margin:18px 0 8px;padding:22px 16px;border:1px dashed #a9c7c0;border-radius:12px;background:#f8fbfa;text-align:center}
+.product-placeholder strong{display:block;margin-bottom:6px;color:var(--ink)}
+.product-placeholder p{margin:0;color:var(--muted);font-size:13px;line-height:1.55}
+@media(max-width:520px){.product-card{grid-template-columns:1fr}.product-photo{max-height:240px}}
+
+
+.category-page{max-width:1050px;margin:0 auto;padding:46px 22px 80px}
+.breadcrumb{font-size:13px;color:var(--muted);margin-bottom:24px}
+.breadcrumb a{color:#b8790b;font-weight:800}
+.category-heading{border-bottom:1px solid var(--line);padding-bottom:22px;margin-bottom:26px}
+.category-heading .eyebrow{color:#b8790b}
+.category-heading h1{font-size:clamp(32px,5vw,48px);letter-spacing:-1px;margin:10px 0;color:var(--ink)}
+.category-heading p{color:var(--muted);line-height:1.7;max-width:720px}
+.product-card{display:grid;grid-template-columns:minmax(220px,360px) 1fr;gap:24px;align-items:center;border:1px solid var(--line);border-radius:16px;padding:18px;background:#fff}
+.product-photo{width:100%;max-height:330px;object-fit:contain;background:#f8f9f8;border-radius:10px}
+.product-info h3{font-size:24px;margin:0 0 10px}
+.product-meta,.product-note{color:var(--muted);font-size:14px;line-height:1.6}
+.product-price{font-size:18px;font-weight:800;color:#b8790b}
+.empty-products{border:1px dashed #a9c7c0;border-radius:14px;padding:38px 22px;background:#f8fbfa;text-align:center}
+.empty-products h3{margin:0 0 8px}.empty-products p{color:var(--muted);line-height:1.7;max-width:620px;margin:0 auto}
+.page-actions{margin-top:28px;display:flex;gap:12px;flex-wrap:wrap}
+.page-actions a{font-weight:800}
+@media(max-width:650px){.product-card{grid-template-columns:1fr}.product-photo{max-height:270px}}
+</style></head>
+<body>
+<div class="topbar">MIRAN ENTERPRISE &nbsp;•&nbsp; POWER TOOLS & INDUSTRIAL SOLUTIONS</div>
+<header><div class="nav">
+<a class="brand" href="index.html"><span class="logo">M</span><span>MIRAN<small>ENTERPRISE</small></span></a>
+<nav><a href="index.html">Home</a><a href="index.html#categories">Categories</a><a href="index.html#about">About Us</a><a href="index.html#repair">Repair Services</a><a href="index.html#contact">Contact</a></nav>
+<a class="nav-cta" href="tel:+918866949492">Call Us&nbsp; ↗</a>
+</div></header>
+<main class="category-page">
+<div class="breadcrumb"><a href="index.html">Home</a> / <a href="index.html#categories">Categories</a> / Workshop Equipment</div>
+<div class="category-heading"><div class="eyebrow">Miran Enterprise product category</div>
+<h1>🧰 Workshop Equipment</h1><p>Workshop and industrial equipment. Product photos, names and prices can be added as you share them.</p></div>
+
+        <div class="empty-products">
+          <h3>Products will be added here</h3>
+          <p>Upload product photos and share the product names and prices for this category. They will appear on this page.</p>
+        </div>
+<div class="page-actions"><a class="btn" href="tel:+918866949492">Call 8866949492</a><a class="btn-outline" style="color:var(--ink);border-color:var(--ink)" href="index.html#categories">← Back to all categories</a></div>
+</main><footer>© 2026 Miran Enterprise. All rights reserved.</footer>
+</body></html>
